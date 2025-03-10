@@ -1,0 +1,1 @@
+True Nida is an AI-powered real estate investment platform that integrates AI-driven property valuation, future price prediction, and ranking based on air quality and other key factors. This document outlines the complete architecture, setup instructions, and coding guidelines for the development team.
