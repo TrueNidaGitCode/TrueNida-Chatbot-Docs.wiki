@@ -1,0 +1,1 @@
+*(Include a system diagram if possible, showing frontend, backend, database, and AI integration
