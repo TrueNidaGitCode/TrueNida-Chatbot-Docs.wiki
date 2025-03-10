@@ -1,4 +1,3 @@
-## 3. Project Overview  
 ### **Tech Stack**
 - **Frontend:** HTML, CSS, JavaScript  
 - **Backend:** Node.js  
