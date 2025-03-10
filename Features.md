@@ -1,4 +1,3 @@
-## 4. Features  
 ### **User Features**
 - Signup/Login  
 - Dashboard for property tracking  
