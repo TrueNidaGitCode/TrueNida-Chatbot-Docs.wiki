@@ -1,8 +1,3 @@
-### **Version Control**
-- GitHub repository for managing code  
-- Feature branches for development  
-- Regular code reviews
-
 # Development Environment Setup Guide
 
 ## 1️⃣ Install Required Software  
@@ -61,7 +56,11 @@ git push origin main
 ---
 
 ### ✅ **Setup Complete!**
-  
+
+### **Version Control**
+- GitHub repository for managing code  
+- Feature branches for development  
+- Regular code reviews
 
 ### **Best Practices**
 - Write clean and modular code  
