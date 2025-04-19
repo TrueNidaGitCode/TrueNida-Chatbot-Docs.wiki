@@ -168,7 +168,9 @@ Restart services after update.
 ### **Check Running Processes**  
 ```sh
 ps aux | grep node  
-ps aux | grep uvicorn  
+ps aux | grep uvicorn 
+sudo lsof -i :8000
+ 
 ```  
 
 ### **Kill Process if Port is in Use**  
