@@ -18,7 +18,7 @@ choco install git nodejs python vscode
 ## 2️⃣ Clone the Repository  
 Run the following command:  
 ```sh
-git clone https://github.com/TrueNidaGitCode/Truenida_Website.git  
+git clone https://<USERNAME>:<TOKEN>@github.com/TrueNidaGitCode/Truenida_Website.git 
 cd Truenida_Website  
 ```  
 
